@@ -6,7 +6,7 @@ I am starting to explore more of these interests through personal projects I am 
 
 ## Tech Stack
 Skills With: 
-- Amazon Web Services
+- Amazon Web Services (AWS): Lambda, API Gateway, DynamoDB, Amplify, S3
 - Git
 - React
 - Node. 
@@ -21,6 +21,7 @@ OK With:
 - Python
 - Bash
 - SQL
+- Java
 
 <!--
 **Mc-Breezy/Mc-Breezy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
