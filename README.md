@@ -1,4 +1,26 @@
-## Hi there 👋
+## About Me
+Hello! My name is Bryson Lewis, or Breeze as my online nickname. I am currently a third year CS student with 
+my main interests being in embedded software engineering, full stack development, back end development, and cloud computing.
+I am starting to explore more of these interests through personal projects I am starting to develop, school, or work experience.
+
+
+## Tech Stack
+Skills With: 
+- Amazon Web Services
+- Git
+- React
+- Node. 
+
+## Languages
+Proficient With:
+- C#
+- C
+- TypeScript
+
+OK With:
+- Python
+- Bash
+- SQL
 
 <!--
 **Mc-Breezy/Mc-Breezy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
